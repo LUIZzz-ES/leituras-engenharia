@@ -5,7 +5,7 @@ Os arquivos das skills **não** ficam neste repositório (alguns pesam centenas 
 cada repo original e copia as skills para `~/.claude/skills`.
 
 ```bash
-bash skills-motion/install.sh            # instala as 53 skills em ~/.claude/skills
+bash skills-motion/install.sh            # instala as 51 skills em ~/.claude/skills
 bash skills-motion/install.sh --libs     # + ffmpeg, manim, librosa, whisperx, remotion CLI
 bash skills-motion/install.sh ./.claude/skills   # instala só neste projeto
 ```
